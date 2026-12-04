@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Harshitha019csd/Harshitha_LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/Harshitha019csd/Harshitha_LeetCode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0624-maximum-distance-in-arrays](https://github.com/Harshitha019csd/Harshitha_LeetCode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -20,4 +21,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Harshitha019csd/Harshitha_LeetCode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0624-maximum-distance-in-arrays](https://github.com/Harshitha019csd/Harshitha_LeetCode/tree/main/0624-maximum-distance-in-arrays/) | Medium |
 <!---LeetCode Topics End-->
